@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION FORM</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Registrazione Utente</h2>
+
+        <form id="userForm">
+            <label>Nome:
+                <input type="text" id="name" name="name" placeholder="Inserisci il tuo Nome">
+                <div class="error" id="error-name"></div>
+            </label>
+
+            <label>Cognome:
+                <input type="text" id="surname" name="surname" placeholder="Inserisci il tuo Cognome">
+                <div class="error" id="error-surname"></div>
+            </label>
+
+            <label>Età:
+                <input type="number" id="age" name="age" placeholder="Inserisci la tua età">
+                <div class="error" id="error-age"></div>
+            </label>
+
+            <label>Indirizzo:
+                <input type="text" id="address" name="address" placeholder="Città - via / piazza - n.°civico">
+            </label>
+
+            <label>CAP:
+                <input type="number" id="cap" name="cap" placeholder="Es:49004">
+                <div class="error" id="error-cap"></div>
+            </label>
+
+            <label>Email:
+                <input type="email" id="email" name="email" placeholder="Inserisci la tue E-mail">
+                <div class="error" id="error-email"></div>
+            </label>
+
+            <label>Password:
+                <input type="password" id="password" name="password" placeholder="Minimo 6 caratteri">
+                <div class="error" id="error-password"></div>
+            </label>
+
+            <label>Conferma Password:
+                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Ripeti la tua password">
+                <div class="error" id="error-confirmPassword"></div>
+            </label>
+
+            <label><input type="checkbox" id="isMarried"> Sposato/a</label>
+            <label><input type="checkbox" id="isActive"> Attivo/a</label>
+
+            <button type="submit" id="submitBtn" disabled>Registrati</button>
+            <p id="success-message"></p>
+        </form>
+    </div>
+
+
+
+
+
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
